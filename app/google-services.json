@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "368142299700",
+    "project_id": "facebook-et46y",
+    "storage_bucket": "facebook-et46y.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:368142299700:android:6557676e7b143989d51061",
+        "android_client_info": {
+          "package_name": "com.example.facebook"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "368142299700-7ttdokgmk8gfin28bjkert4ovuab0ttv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSoklrumg77mDE96c3FnZD5i6fU0-6yTI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "368142299700-7ttdokgmk8gfin28bjkert4ovuab0ttv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
